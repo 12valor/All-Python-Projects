@@ -1,0 +1,3 @@
+ADMIN NAME      PASSWORD     TOTAL SEARCHES
+-----------------------------------------
+admin           admin1       6             
